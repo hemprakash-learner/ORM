@@ -19,19 +19,16 @@ erDiagram
 ## DESIGN STEPS
 
 ### STEP 1:
-Clone the problem repository from GitHub.
+Clone the problem from GitHub
 
 ### STEP 2:
-Create a new Django project named `FoodHub` and an app named `foodapp`.
+Create a new app in Django project
 
 ### STEP 3:
-Enter the required code in `models.py` and `admin.py` to create and manage the database models.
+Enter the code for admin.py and models.py
 
 ### STEP 4:
-Execute Django migrations and create a superuser to access the Django Admin page.
-
-### STEP 5:
-Open Django Admin and create records for customers, restaurants, menu items, orders and order items.
+Execute Django admin and create details for 10 books
 
 ## PROGRAM
 
