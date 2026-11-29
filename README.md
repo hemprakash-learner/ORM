@@ -1,7 +1,5 @@
 # Ex02 Django ORM Web Application
-
 ## Date:26-11-2026
----
 ##REG NO:26016351
 ---
 ## AIM
