@@ -42,23 +42,10 @@ The complete program is available in the `FoodHub/foodapp/` directory.
 - `admin.py` – Registers the models in Django Admin.
 
 ## OUTPUT
-
-### 1. Django Admin Dashboard
-
-![Admin Dashboard](FoodHub/screenshots/admin_dashboard.png)
-
-### 2. Customer Records
-
-![Customer Records](FoodHub/screenshots/customer.png)
-
-### 3. Restaurant and Menu Item Records
-
-![Restaurant and Menu Item Records](FoodHub/screenshots/items_restaurants.png)
-
-### 4. Order Records
-
-![Order Records](FoodHub/screenshots/orders.png)
-
+![alt text](<FoodHub/Screenshot 2026-11-26 190858.png>)
+![alt text](<FoodHub/Screenshot 2026-11-26 190948.png>)
+![alt text](<FoodHub/Screenshot 2026-11-26 191019.png>)
+![alt text](<FoodHub/Screenshot 2026-11-26 191049.png>)
 ## RESULT
 
 Thus, the Django application for managing an online food delivery platform using Object Relational Mapping (ORM) was executed successfully.
